@@ -1,138 +1,518 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>سياسة الخصوصية - تطبيق أنيس</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="سياسة الخصوصية لتطبيق أنيس للأذكار" />
+  <meta name="theme-color" content="#0F766E" />
+  <title>سياسة الخصوصية | أنيس</title>
 
-<style>
-body{
-    font-family: Tahoma, Arial, sans-serif;
-    background:#f7f8fa;
-    color:#222;
-    line-height:1.9;
-    max-width:900px;
-    margin:auto;
-    padding:40px 20px;
-}
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7f6;
+      --surface: rgba(255, 255, 255, 0.92);
+      --surface-border: rgba(15, 118, 110, 0.12);
+      --text: #17211f;
+      --muted: #5f6e6a;
+      --primary: #0f766e;
+      --primary-soft: #dff4f1;
+      --shadow: 0 24px 60px rgba(15, 51, 47, 0.12);
+      --radius: 24px;
+    }
 
-.container{
-    background:#fff;
-    padding:35px;
-    border-radius:16px;
-    box-shadow:0 6px 18px rgba(0,0,0,.08);
-}
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1211;
+        --surface: rgba(20, 29, 27, 0.94);
+        --surface-border: rgba(112, 219, 205, 0.14);
+        --text: #edf7f5;
+        --muted: #a8bab6;
+        --primary: #76d5c9;
+        --primary-soft: rgba(63, 157, 145, 0.16);
+        --shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+      }
+    }
 
-h1{
-    color:#0F7A5A;
-    text-align:center;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-h2{
-    color:#0F7A5A;
-    margin-top:30px;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-p,li{
-    font-size:17px;
-}
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "SF Pro Text",
+        "Segoe UI",
+        Tahoma,
+        Arial,
+        sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(15, 118, 110, 0.13), transparent 34rem),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.95;
+    }
 
-.footer{
-    margin-top:40px;
-    text-align:center;
-    color:#777;
-    font-size:14px;
-}
-</style>
+    a {
+      color: var(--primary);
+      text-underline-offset: 4px;
+    }
 
+    .page {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
+    }
+
+    .card {
+      overflow: hidden;
+      border: 1px solid var(--surface-border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .hero {
+      position: relative;
+      padding: 44px 40px 32px;
+      background:
+        linear-gradient(135deg, rgba(15, 118, 110, 0.14), transparent 62%),
+        var(--surface);
+      border-bottom: 1px solid var(--surface-border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .logo {
+      display: grid;
+      width: 56px;
+      height: 56px;
+      place-items: center;
+      border-radius: 18px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 30px;
+      font-weight: 800;
+      box-shadow: inset 0 0 0 1px var(--surface-border);
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 700px;
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      line-height: 1.2;
+      letter-spacing: -0.045em;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .meta {
+      display: inline-flex;
+      margin-top: 22px;
+      padding: 8px 14px;
+      border: 1px solid var(--surface-border);
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .content {
+      padding: 16px 40px 42px;
+    }
+
+    section {
+      padding: 25px 0;
+      border-bottom: 1px solid var(--surface-border);
+    }
+
+    section:last-child {
+      border-bottom: 0;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      color: var(--primary);
+      font-size: 1.25rem;
+      line-height: 1.5;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    ul {
+      margin: 12px 0 0;
+      padding-right: 22px;
+      color: var(--muted);
+    }
+
+    li + li {
+      margin-top: 6px;
+    }
+
+    .note {
+      margin-top: 14px;
+      padding: 16px 18px;
+      border-right: 4px solid var(--primary);
+      border-radius: 14px;
+      background: var(--primary-soft);
+      color: var(--text);
+    }
+
+    .contact {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .footer {
+      padding: 24px 40px 30px;
+      border-top: 1px solid var(--surface-border);
+      color: var(--muted);
+      text-align: center;
+      font-size: 0.92rem;
+    }
+
+    .language-switch {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      border: 1px solid var(--surface-border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 9px 13px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .en {
+      display: none;
+      direction: ltr;
+      text-align: left;
+    }
+
+    body.english {
+      direction: ltr;
+    }
+
+    body.english .ar {
+      display: none;
+    }
+
+    body.english .en {
+      display: block;
+    }
+
+    body.english ul {
+      padding-right: 0;
+      padding-left: 22px;
+    }
+
+    body.english .note {
+      border-right: 0;
+      border-left: 4px solid var(--primary);
+    }
+
+    @media (max-width: 680px) {
+      .page {
+        width: min(100% - 20px, 960px);
+        padding-top: 10px;
+      }
+
+      .hero,
+      .content,
+      .footer {
+        padding-right: 22px;
+        padding-left: 22px;
+      }
+
+      .hero {
+        padding-top: 76px;
+      }
+
+      .language-switch {
+        top: 18px;
+        left: 18px;
+      }
+
+      .brand {
+        margin-bottom: 22px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <main class="page">
+    <article class="card">
+      <header class="hero">
+        <button class="language-switch" id="languageButton" type="button" aria-label="تغيير اللغة">
+          English
+        </button>
 
-<div class="container">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">أ</div>
+          <p class="brand-name ar">تطبيق أنيس</p>
+          <p class="brand-name en">Anees App</p>
+        </div>
 
-<h1>سياسة الخصوصية لتطبيق أنيس</h1>
+        <div class="ar">
+          <h1>سياسة الخصوصية</h1>
+          <p class="intro">
+            نحترم خصوصية مستخدمي تطبيق أنيس، ونوضح في هذه الصفحة كيفية تعامل التطبيق
+            مع البيانات والمعلومات.
+          </p>
+          <span class="meta">آخر تحديث: 31 يوليو 2026</span>
+        </div>
 
-<p>
-آخر تحديث: 15 يوليو 2026
-</p>
+        <div class="en">
+          <h1>Privacy Policy</h1>
+          <p class="intro">
+            Anees respects the privacy of its users. This page explains how the app
+            handles information and local app data.
+          </p>
+          <span class="meta">Last updated: July 31, 2026</span>
+        </div>
+      </header>
 
-<p>
-يهدف تطبيق <strong>أنيس</strong> إلى مساعدة المستخدم على قراءة الأذكار اليومية بطريقة بسيطة وآمنة، مع احترام خصوصية المستخدم بشكل كامل.
-</p>
+      <div class="content ar">
+        <section>
+          <h2>1. البيانات التي نجمعها</h2>
+          <p>
+            لا يقوم تطبيق أنيس بجمع أو إرسال بيانات شخصية إلى أي خادم. ولا يطلب التطبيق
+            إنشاء حساب أو تسجيل الدخول.
+          </p>
+          <ul>
+            <li>لا نجمع الاسم أو البريد الإلكتروني أو رقم الهاتف.</li>
+            <li>لا نجمع الموقع الجغرافي أو جهات الاتصال.</li>
+            <li>لا نجمع الصور أو الملفات الشخصية.</li>
+            <li>لا نستخدم أدوات إعلانية أو أنظمة تتبع للمستخدم.</li>
+          </ul>
+        </section>
 
-<h2>جمع البيانات</h2>
+        <section>
+          <h2>2. البيانات المخزنة محليًا</h2>
+          <p>
+            قد يحفظ التطبيق بعض البيانات على جهاز المستخدم فقط، مثل المفضلة، وإعدادات
+            القراءة، وحجم الخط، وإعدادات التذكير، وبيانات العداد أو السبحة.
+          </p>
+          <div class="note">
+            لا يتم إرسال هذه البيانات خارج الجهاز، وتُستخدم فقط لتوفير وظائف التطبيق
+            وحفظ تفضيلات المستخدم.
+          </div>
+        </section>
 
-<p>
-لا يقوم تطبيق أنيس بجمع أو تخزين أو إرسال أي بيانات شخصية إلى أي خادم.
-</p>
+        <section>
+          <h2>3. الإشعارات</h2>
+          <p>
+            يستخدم التطبيق إشعارات محلية لتذكير المستخدم بالأذكار وفق الإعدادات التي
+            يختارها. لا تتطلب هذه الإشعارات إرسال بيانات شخصية إلى خادم خارجي.
+          </p>
+          <p style="margin-top: 10px;">
+            يمكن إيقاف الإشعارات في أي وقت من خلال:
+            <strong>إعدادات iPhone ← الإشعارات ← أنيس</strong>.
+          </p>
+        </section>
 
-<h2>البيانات المخزنة على الجهاز</h2>
+        <section>
+          <h2>4. مشاركة المحتوى</h2>
+          <p>
+            يتيح التطبيق للمستخدم مشاركة الأذكار باستخدام خيارات المشاركة المتوفرة في
+            نظام التشغيل. تتم المشاركة فقط عندما يطلبها المستخدم، ولا يحتفظ التطبيق
+            بنسخة من المحتوى الذي تمت مشاركته.
+          </p>
+        </section>
 
-<p>
-قد يحتفظ التطبيق ببعض البيانات داخل جهاز المستخدم فقط لتحسين تجربة الاستخدام، مثل:
-</p>
+        <section>
+          <h2>5. خدمات الطرف الثالث</h2>
+          <p>
+            لا يستخدم التطبيق خدمات إعلانات أو تحليلات أو تتبع. وقد يؤدي فتح رابط خارجي
+            من داخل التطبيق إلى تطبيق سياسة الخصوصية الخاصة بالموقع الخارجي.
+          </p>
+        </section>
 
-<ul>
+        <section>
+          <h2>6. الاحتفاظ بالبيانات وحذفها</h2>
+          <p>
+            تبقى البيانات المحلية محفوظة على الجهاز حتى يقوم المستخدم بحذفها من داخل
+            التطبيق، إن توفرت هذه الميزة، أو حتى يقوم بحذف التطبيق من الجهاز.
+          </p>
+        </section>
 
-<li>الأذكار المفضلة.</li>
+        <section>
+          <h2>7. خصوصية الأطفال</h2>
+          <p>
+            لا يجمع تطبيق أنيس بيانات شخصية من الأطفال أو من أي مستخدم آخر.
+          </p>
+        </section>
 
-<li>عداد قراءة الأذكار.</li>
+        <section>
+          <h2>8. التغييرات على السياسة</h2>
+          <p>
+            قد نقوم بتحديث هذه السياسة عند إضافة ميزات جديدة أو عند تغير المتطلبات.
+            سيتم نشر أي تحديث على هذه الصفحة مع تعديل تاريخ آخر تحديث.
+          </p>
+        </section>
 
-<li>تقدم المستخدم.</li>
+        <section>
+          <h2>9. التواصل معنا</h2>
+          <p>
+            للاستفسارات المتعلقة بالخصوصية، يمكن التواصل عبر البريد الإلكتروني:
+          </p>
+          <a class="contact" href="mailto:YOUR_EMAIL@example.com">
+            YOUR_EMAIL@example.com
+          </a>
+        </section>
+      </div>
 
-<li>إعدادات التطبيق.</li>
+      <div class="content en">
+        <section>
+          <h2>1. Information We Collect</h2>
+          <p>
+            Anees does not collect or transmit personal data to any server. The app
+            does not require account registration or sign-in.
+          </p>
+          <ul>
+            <li>We do not collect names, email addresses, or phone numbers.</li>
+            <li>We do not collect location data or contacts.</li>
+            <li>We do not collect photos or personal files.</li>
+            <li>We do not use advertising or user-tracking technologies.</li>
+          </ul>
+        </section>
 
-<li>إعدادات القراءة.</li>
+        <section>
+          <h2>2. Data Stored Locally</h2>
+          <p>
+            The app may store favorites, reading preferences, font size, reminder
+            settings, and counter data locally on the user's device.
+          </p>
+          <div class="note">
+            This information is not transmitted outside the device and is used only
+            to provide app functionality and retain user preferences.
+          </div>
+        </section>
 
-<li>إعدادات التذكير.</li>
+        <section>
+          <h2>3. Notifications</h2>
+          <p>
+            The app uses local notifications to remind users of adhkar based on their
+            selected settings. These notifications do not require personal data to be
+            sent to an external server.
+          </p>
+          <p style="margin-top: 10px;">
+            Notifications can be disabled through:
+            <strong>iPhone Settings → Notifications → Anees</strong>.
+          </p>
+        </section>
 
-</ul>
+        <section>
+          <h2>4. Sharing Content</h2>
+          <p>
+            Users may share adhkar through the sharing options provided by the
+            operating system. Sharing occurs only at the user's request, and the app
+            does not retain a copy of shared content.
+          </p>
+        </section>
 
-<p>
-تبقى هذه البيانات داخل جهاز المستخدم ولا يتم إرسالها إلى أي جهة خارجية.
-</p>
+        <section>
+          <h2>5. Third-Party Services</h2>
+          <p>
+            The app does not use advertising, analytics, or tracking services. When
+            users open an external link, the privacy policy of the external website
+            may apply.
+          </p>
+        </section>
 
-<h2>الإشعارات</h2>
+        <section>
+          <h2>6. Data Retention and Deletion</h2>
+          <p>
+            Local data remains on the device until the user removes it from within the
+            app, where available, or deletes the app from the device.
+          </p>
+        </section>
 
-<p>
-يستخدم التطبيق إشعارات محلية لتذكير المستخدم بالأذكار حسب الإعدادات التي يختارها.
-</p>
+        <section>
+          <h2>7. Children's Privacy</h2>
+          <p>
+            Anees does not collect personal information from children or any other
+            users.
+          </p>
+        </section>
 
-<p>
-لا يتم إرسال أي بيانات عبر الإنترنت عند استخدام هذه الإشعارات.
-</p>
+        <section>
+          <h2>8. Changes to This Policy</h2>
+          <p>
+            We may update this policy when new features are added or requirements
+            change. Updates will be published on this page with a revised date.
+          </p>
+        </section>
 
-<h2>مشاركة البيانات</h2>
+        <section>
+          <h2>9. Contact Us</h2>
+          <p>For privacy-related questions, contact us at:</p>
+          <a class="contact" href="mailto:dev.albaraasobh@gmail.com">
+            YOUR_EMAIL@example.com
+          </a>
+        </section>
+      </div>
 
-<p>
-لا يقوم التطبيق ببيع أو مشاركة أو نقل أي بيانات شخصية مع أي طرف ثالث.
-</p>
+      <footer class="footer">
+        <span class="ar">© 2026 أنيس. جميع الحقوق محفوظة.</span>
+        <span class="en">© 2026 Anees. All rights reserved.</span>
+      </footer>
+    </article>
+  </main>
 
-<h2>حذف البيانات</h2>
+  <script>
+    const button = document.getElementById("languageButton");
 
-<p>
-يمكن للمستخدم حذف جميع بيانات التطبيق في أي وقت عن طريق حذف بيانات التطبيق من إعدادات الهاتف أو إزالة التطبيق.
-</p>
-
-<h2>التعديلات على السياسة</h2>
-
-<p>
-قد يتم تحديث سياسة الخصوصية عند الحاجة، وسيتم نشر آخر نسخة على هذه الصفحة.
-</p>
-
-<h2>التواصل</h2>
-
-<p>
-لأي استفسار يتعلق بسياسة الخصوصية يمكن التواصل مع مطور التطبيق عبر صفحة التطبيق في متجر Google Play.
-</p>
-
-<div class="footer">
-
-© 2026 تطبيق أنيس
-
-</div>
-
-</div>
-
+    button.addEventListener("click", () => {
+      const isEnglish = document.body.classList.toggle("english");
+      document.documentElement.lang = isEnglish ? "en" : "ar";
+      document.documentElement.dir = isEnglish ? "ltr" : "rtl";
+      button.textContent = isEnglish ? "العربية" : "English";
+      button.setAttribute(
+        "aria-label",
+        isEnglish ? "Switch to Arabic" : "تغيير اللغة"
+      );
+    });
+  </script>
 </body>
 </html>
